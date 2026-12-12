@@ -1,26 +1,30 @@
-# وب‌سایت رزومه شخصی (Personal Resume Website
+﻿# Personal Resume — Amir Hossein Rezaaie
 
-این پروژه یک وب‌سایت رزومه و پرتفولیوی شخصی چندصفحه‌ای است که با **HTML** و **CSS** خالص ساخته شده. هدف اصلی، تمرین قابلیت‌های پیشرفته CSS مانند Flexbox، Grid، طراحی واکنش‌گرا (Responsive)، افکت‌های visual و مدیریت overflow بوده.
+A responsive Persian portfolio built with Next.js, React, TypeScript, Framer Motion and a reusable component system.
 
-### لینک زنده (Live Demo)
-https://amirhosseinrezaaie.github.io/CW_project_Resume-Web-Page/
+## Development
 
-### ویژگی‌های اصلی پروژه
-- **طراحی واکنش‌گرا (Responsive Design)**: سایت در موبایل، تبلت و دسکتاپ به خوبی نمایش داده می‌شه (با Media Queries).
-- **Flexbox**: استفاده شده برای منوی ناوبری، لیست مهارت‌ها، کارت‌های پرتفولیو و ترازبندی عناصر.
-- **CSS Grid**: برای چیدمان دوبعدی در صفحه اصلی و بخش پرتفولیو.
-- **افکت‌های پیشرفته**:
-  - `box-shadow` روی کارت‌ها، دکمه‌ها، تصاویر و بخش‌ها.
-  - `overflow: auto/scroll` در بخش‌های گالری و متن‌های بلند.
-- **متغیرهای CSS (Custom Properties)**: برای رنگ‌ها و فونت‌ها جهت نگهداری آسان کد.
-- **ساختار چندصفحه‌ای**:
-  - `index.html`: صفحه اصلی (خانه)
-  - `About.html`: درباره من
-  - `portfolio.html`: نمونه کارها
-  - `Contact.html`: تماس با من
+```bash
+npm install
+npm run dev
+```
 
-### مهارت‌های نمایش داده شده
-- برنامه‌نویسی: Python, C/C++
-- طراحی وب: HTML, CSS
-- ابزارهای طراحی: Figma
-- مهندسی: Matlab
+## Quality checks
+
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
+
+## GitHub Pages
+
+The project uses Next.js static export. The production build writes the site to `out/`; the GitHub Actions workflow deploys this directory to GitHub Pages.
+
+## Content
+
+Project cards and biography details currently use clearly identified mock content. Replace `lib/data.ts` and the page copy with verified project details before presenting them as real work. Existing public contact channels are retained in the shared footer and contact page.
+
+## Original website backup
+
+The original HTML/CSS version is preserved in `backups/resume-v1.0.0-source.zip` and tagged `v1.0.0`.

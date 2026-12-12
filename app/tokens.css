@@ -1,0 +1,2 @@
+﻿@font-face{font-family:Dana;src:local('Arial')}
+:root{--ink:#151719;--paper:#f4f3ef;--surface:#fff;--muted:#777b7b;--line:#deded8;--accent:#b9f35d;--blue:#8ca9ff;--font-body:var(--font-dana),Arial,sans-serif;--font-display:var(--font-morabba),var(--font-dana),sans-serif;--container:1240px;--ease:cubic-bezier(.22,1,.36,1)}
