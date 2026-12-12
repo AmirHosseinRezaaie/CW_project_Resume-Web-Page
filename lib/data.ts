@@ -10,17 +10,18 @@ export type Project = {
   stack: string[];
   accent: string;
   visual: string;
+  image: string;
   featured?: boolean;
   year: string;
 };
 
 export const projects: Project[] = [
-  { id: 1, title: 'Sentiment Intelligence', category: 'AI & Data', description: 'A mock end-to-end platform for collecting, cleaning and understanding customer feedback with machine learning.', stack: ['Python', 'FastAPI', 'NLP', 'PostgreSQL'], accent: '#a7f3d0', visual: 'signal', featured: true, year: '2026' },
-  { id: 2, title: 'Building Operations', category: 'Web', description: 'A multi-tenant workspace concept for simplifying residential building operations and resident communication.', stack: ['Next.js', 'TypeScript', 'NestJS', 'PostgreSQL'], accent: '#c4b5fd', visual: 'building', featured: true, year: '2026' },
-  { id: 3, title: 'Community Signals', category: 'Automation', description: 'A research assistant concept for organizing public community signals and turning noisy data into useful insights.', stack: ['Python', 'Telegram API', 'Automation'], accent: '#fcd34d', visual: 'orbit', year: '2026' },
-  { id: 4, title: 'Open Source Explorer', category: 'Research', description: 'A structured research workflow for mapping repositories, technical ecosystems and project activity.', stack: ['OSINT', 'Python', 'Data Analysis'], accent: '#93c5fd', visual: 'nodes', year: '2025' },
-  { id: 5, title: 'Commerce Experience', category: 'Web', description: 'A responsive commerce interface concept with a clear product journey and thoughtful interaction details.', stack: ['React', 'TypeScript', 'UI/UX'], accent: '#f9a8d4', visual: 'commerce', year: '2025' },
-  { id: 6, title: 'Predictive Lab', category: 'AI & Data', description: 'An experimental workspace for exploring datasets, model behavior and visual evaluation workflows.', stack: ['Deep Learning', 'Python', 'Pandas'], accent: '#fdba74', visual: 'model', year: '2025' },
+  { id: 1, title: 'Sentiment Intelligence', category: 'AI & Data', description: 'یک نمونه‌ی نمایشی از سامانه‌ی تحلیل احساسات؛ گردآوری دیدگاه‌ها، پاک‌سازی داده و استخراج بینش از بازخورد مشتریان.', stack: ['Python', 'FastAPI', 'NLP', 'PostgreSQL'], accent: '#a7f3d0', visual: 'signal', image:'/project-ml.jpg', featured: true, year: '2026' },
+  { id: 2, title: 'Building Operations', category: 'Web', description: 'مفهوم یک فضای یکپارچه برای مدیریت ساختمان، پیگیری امور ساکنان، پرداخت‌ها و هماهنگی خدمات.', stack: ['Next.js', 'TypeScript', 'NestJS', 'PostgreSQL'], accent: '#c4b5fd', visual: 'building', image:'/project-web.jpg', featured: true, year: '2026' },
+  { id: 3, title: 'Community Signals', category: 'Automation', description: 'دستیار پژوهشی نمونه برای دسته‌بندی سیگنال‌های عمومی انجمن‌ها و تبدیل داده‌های پراکنده به بینش کاربردی.', stack: ['Python', 'Telegram API', 'Automation'], accent: '#fcd34d', visual: 'orbit', image:'/project-truck.jpg', year: '2026' },
+  { id: 4, title: 'Open Source Explorer', category: 'Research', description: 'گردش‌کار پژوهشی برای بررسی مخازن کد، شناخت اکوسیستم‌های فنی و تحلیل فعالیت پروژه‌های متن‌باز.', stack: ['OSINT', 'Python', 'Data Analysis'], accent: '#93c5fd', visual: 'nodes', image:'/project-cad.jpg', year: '2025' },
+  { id: 5, title: 'Commerce Experience', category: 'Web', description: 'طرح اولیه‌ی تجربه‌ی خرید واکنش‌گرا با مسیر روشن انتخاب محصول و جزئیات دقیق تجربه‌ی کاربری.', stack: ['React', 'TypeScript', 'UI/UX'], accent: '#f9a8d4', visual: 'commerce', image:'/project-figma.jpg', year: '2025' },
+  { id: 6, title: 'Predictive Lab', category: 'AI & Data', description: 'محیط آزمایشی برای کاوش مجموعه‌داده‌ها، رفتار مدل‌ها و ارزیابی بصری فرایندهای یادگیری ماشین.', stack: ['Deep Learning', 'Python', 'Pandas'], accent: '#fdba74', visual: 'model', image:'/project-ml.jpg', year: '2025' },
 ];
 
 export const skillGroups = [

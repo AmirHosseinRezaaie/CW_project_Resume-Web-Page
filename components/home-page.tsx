@@ -1,6 +1,7 @@
 ﻿'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { BrainCircuit, Check, ChevronDown, Code2, Database, Globe2, Layers3, Mail, Sparkles, Workflow, Braces } from 'lucide-react';
@@ -10,7 +11,7 @@ import { ProjectExplorer } from '@/components/project-explorer';
 const icons = [Code2, Database, BrainCircuit, Globe2, Layers3, Workflow];
 
 function HeroVisual() {
-  return <div className="hero-visual" role="img" aria-label="تصویر انتزاعی از فضای توسعه نرم‌افزار"><div className="visual-topline"><span><i /> AVAILABLE FOR SELECT PROJECTS</span><span>REMOTE / WORLDWIDE</span></div><div className="visual-grid"><div className="visual-ring ring-one" /><div className="visual-ring ring-two" /><div className="visual-ring ring-three" /><div className="visual-cross cross-one" /><div className="visual-cross cross-two" /><div className="visual-core"><div className="core-glow" /><span>AR</span><small>BUILDING<br />WHAT MATTERS</small></div><div className="visual-chip chip-top"><Braces size={15} /> FULL STACK</div><div className="visual-chip chip-bottom"><BrainCircuit size={15} /> AI / DATA</div><span className="visual-coordinate">35°41′ N<br />51°25′ E</span><span className="visual-index">FIG. 001</span></div><div className="visual-caption"><span>SOFTWARE ENGINEERING</span><span>CREATIVE TECHNOLOGY</span><span>EST. 2026</span></div></div>;
+  return <div className="hero-visual" role="img" aria-label="پرتره امیرحسین رضایی در قاب گرافیکی"><div className="visual-topline"><span><i /> AVAILABLE FOR SELECT PROJECTS</span><span>REMOTE / WORLDWIDE</span></div><div className="visual-grid"><div className="visual-ring ring-one" /><div className="visual-ring ring-two" /><div className="visual-ring ring-three" /><div className="visual-cross cross-one" /><div className="visual-cross cross-two" /><div className="visual-core"><Image src="/profile.jpg" alt="پرتره امیرحسین رضایی" fill sizes="(max-width: 760px) 145px, 182px" priority style={{objectFit:'cover',objectPosition:'center 30%',borderRadius:'50%'}} /><small>BUILDING<br />WHAT MATTERS</small></div><div className="visual-chip chip-top"><Braces size={15} /> FULL STACK</div><div className="visual-chip chip-bottom"><BrainCircuit size={15} /> AI / DATA</div><span className="visual-coordinate">35°41′ N<br />51°25′ E</span><span className="visual-index">FIG. 001</span></div><div className="visual-caption"><span>SOFTWARE ENGINEERING</span><span>CREATIVE TECHNOLOGY</span><span>EST. 2026</span></div></div>;
 }
 
 export function HomePage() {
