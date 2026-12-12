@@ -1,4 +1,6 @@
-﻿export type ProjectCategory = 'All' | 'Web' | 'AI & Data' | 'Automation' | 'Research';
+﻿const publicAsset = (path: string) => `${process.env.NODE_ENV === 'production' ? '/CW_project_Resume-Web-Page' : ''}${path}`;
+
+export type ProjectCategory = 'All' | 'Web' | 'AI & Data' | 'Automation' | 'Research';
 
 export type Project = {
   id: number;
@@ -33,7 +35,7 @@ export const experience = [
 ];
 
 export const contactLinks = [
-  { label: 'Telegram', href: 'https://t.me/amirhossein122333', image: '/telegram.png', handle: '@amirhossein122333' },
-  { label: 'WhatsApp', href: 'https://wa.me/qr/DXZSKFSOLGCMH1', image: '/whatsapp.png', handle: 'Let’s talk' },
-  { label: 'Eitaa', href: 'https://eitaa.com/amirhossein122333', image: '/eitaa.png', handle: '@amirhossein122333' },
+  { label: 'Telegram', href: 'https://t.me/amirhossein122333', image: publicAsset('/telegram.png'), handle: '@amirhossein122333' },
+  { label: 'WhatsApp', href: 'https://wa.me/qr/DXZSKFSOLGCMH1', image: publicAsset('/whatsapp.png'), handle: 'Let’s talk' },
+  { label: 'Eitaa', href: 'https://eitaa.com/amirhossein122333', image: publicAsset('/eitaa.png'), handle: '@amirhossein122333' },
 ];
