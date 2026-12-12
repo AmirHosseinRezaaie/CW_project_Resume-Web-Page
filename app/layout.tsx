@@ -3,12 +3,19 @@ import localFont from 'next/font/local';
 import './globals.css';
 import { SiteShell } from '@/components/site-shell';
 
-const dana = localFont({ src: [{ path: './fonts/dana-medium.ttf', weight: '400' }, { path: './fonts/dana-bold.ttf', weight: '700' }], variable: '--font-dana', display: 'swap' });
+const dana = localFont({ src: [
+  { path: './fonts/dana-light.ttf', weight: '300' },
+  { path: './fonts/dana-medium.ttf', weight: '400' },
+  { path: './fonts/dana-demibold.ttf', weight: '500' },
+  { path: './fonts/dana-bold.ttf', weight: '700' },
+  { path: './fonts/dana-extrabold.ttf', weight: '800' },
+  { path: './fonts/dana-black.ttf', weight: '900' },
+], variable: '--font-dana', display: 'swap' });
 const morabba = localFont({ src: './fonts/morabba-bold.ttf', variable: '--font-morabba', display: 'swap' });
 
 export const metadata: Metadata = {
   title: 'Amir Hossein Rezaaie — Software Engineer',
-  description: 'Personal portfolio of Amir Hossein Rezaaie. Software engineering, web development, AI and data.',
+  description: 'رزومه و نمونه‌کارهای امیرحسین رضایی؛ دانشجوی مهندسی کامپیوتر دانشگاه علم و صنعت ایران، توسعه‌دهنده نرم‌افزار با تمرکز بر بک‌اند، مهندسی داده، هوش مصنوعی و اتوماسیون.',
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

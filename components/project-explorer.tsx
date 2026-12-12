@@ -1,22 +1,22 @@
-﻿'use client';
+'use client';
 
 import Image from 'next/image';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowUpLeft, Search, X } from 'lucide-react';
+import { ArrowUpLeft, ExternalLink, Github, Search, X } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { projects, type ProjectCategory } from '@/lib/data';
 
-const categories: ProjectCategory[] = ['All', 'Web', 'AI & Data', 'Automation', 'Research'];
-const categoryLabels: Record<ProjectCategory, string> = { All: 'همه', Web: 'توسعه وب', 'AI & Data': 'هوش مصنوعی و داده', Automation: 'اتوماسیون', Research: 'تحقیق و OSINT' };
+const categories: ProjectCategory[] = ['All', 'Web', 'AI & Data', 'Automation', 'Systems', 'Game', 'Research'];
+const categoryLabels: Record<ProjectCategory, string> = { All: 'همه', Web: 'توسعه وب', 'AI & Data': 'هوش مصنوعی و داده', Automation: 'اتوماسیون', Systems: 'سیستم‌ها', Game: 'گرافیک و بازی', Research: 'تحقیق و OSINT' };
 
 function ProjectCard({ project, index }: { project: typeof projects[number]; index: number }) {
   const [expanded, setExpanded] = useState(false);
-  return <motion.article className="project-card" layout initial={{ opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: .97 }} transition={{ duration: .38, delay: index * .045 }}>
-    <button className="project-image-link" aria-label={`نمایش جزئیات ${project.title}`} aria-expanded={expanded} onClick={() => setExpanded(!expanded)}><div className="project-art"><Image src={project.image} alt={`تصویر نمایشی پروژه ${project.title}`} fill sizes="(max-width: 760px) 100vw, (max-width: 1050px) 50vw, 33vw" /></div><span className="project-open"><ArrowUpLeft size={20} /></span></button>
+  return <motion.article className={`project-card project-card-${project.visual}`} layout initial={{ opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: .97 }} transition={{ duration: .38, delay: index * .045 }}>
+    <button className="project-image-link" aria-label={`نمایش جزئیات ${project.title}`} aria-expanded={expanded} onClick={() => setExpanded(!expanded)}><div className="project-art"><Image src={project.image} alt={`تصویر پروژه ${project.title}`} fill sizes="(max-width: 760px) 100vw, (max-width: 1050px) 50vw, 33vw" /></div><span className="project-open"><ArrowUpLeft size={20} /></span></button>
     <div className="project-meta"><span>{categoryLabels[project.category]}</span><span>{project.year}</span></div>
     <h3>{project.title}</h3><p>{project.description}</p>
     <div className="project-tags">{project.stack.map((tag) => <span key={tag}>{tag}</span>)}</div>
-    {expanded && <div className="project-detail"><strong>درباره‌ی این مفهوم</strong><p>این مورد یک محتوای نمونه برای نمایش ساختار پروژه است. مسئله، راهکار و فناوری‌های احتمالی در این سناریو معرفی شده‌اند و جزئیات نهایی پس از جایگزینی با نمونه‌کار واقعی تکمیل می‌شوند.</p></div>}
+    {expanded && <div className="project-detail"><strong>درباره‌ی پروژه</strong><p>{project.detail}</p><div className="project-links">{project.repoUrl && <a href={project.repoUrl} target="_blank" rel="noreferrer"><Github size={15}/> مخزن GitHub <ExternalLink size={13}/></a>}{project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noreferrer"><ExternalLink size={15}/> مشاهده نسخه آنلاین</a>}</div></div>}
     <button className="project-detail-toggle" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{expanded ? 'بستن جزئیات' : 'مشاهده جزئیات'} <ArrowUpLeft size={15}/></button>
   </motion.article>;
 }
@@ -32,4 +32,3 @@ export function ProjectExplorer({ limit }: { limit?: number }) {
     {filtered.length === 0 && <div className="empty-projects">در این دسته هنوز پروژه‌ای قرار نگرفته است.</div>}
   </div>;
 }
-

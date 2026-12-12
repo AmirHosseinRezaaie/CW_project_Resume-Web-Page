@@ -36,7 +36,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
         <div className="header-inner container">
           <Link className="brand" href="/" aria-label="صفحه اصلی امیرحسین رضایی">
             <span className="brand-mark">AR<span>.</span></span>
-            <span className="brand-name">امیرحسین رضایی<small>مهندس نرم‌افزار</small></span>
+            <span className="brand-name">امیرحسین رضایی<small>دانشجوی مهندسی کامپیوتر · توسعه‌دهنده</small></span>
           </Link>
           <nav className="desktop-nav" aria-label="ناوبری اصلی">
             {navItems.map((item) => <Link key={item.href} href={item.href} className={pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href)) ? 'active' : ''}>{item.label}</Link>)}
